@@ -1,7 +1,7 @@
 ---
 eu:
   locale:
-    name: Euskera
+    name: Euskara
   admin:
     cas_users_controller:
       dni_already_registered: NAN dagoeneko erregistratuta dago!
