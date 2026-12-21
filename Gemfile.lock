@@ -37,10 +37,10 @@ GIT
 
 GIT
   remote: https://github.com/openpoke/decidim-module-pokecode.git
-  revision: 8b1176742b1c56e221120c5b1690ae18dd249d0c
+  revision: 4f8879eb8894bb42e4f0f5cf9d85d87371800906
   branch: release/0.31-stable
   specs:
-    decidim-pokecode (0.3.2)
+    decidim-pokecode (0.3.3)
       aws-sdk-s3
       decidim-core (>= 0.31.2, < 0.32)
       deface (>= 1.5)
@@ -1270,7 +1270,7 @@ CHECKSUMS
   decidim-meetings (0.31.9)
   decidim-pages (0.31.9)
   decidim-participatory_processes (0.31.9)
-  decidim-pokecode (0.3.2)
+  decidim-pokecode (0.3.3)
   decidim-proposals (0.31.9)
   decidim-sortitions (0.31.9)
   decidim-surveys (0.31.9)
